@@ -1,0 +1,43 @@
+/* Layout input */
+.Box1 { height: auto; padding-bottom: 15px; }
+.File { width: 100%; }
+#Paste { height: 150px; }
+
+.Actions { display: flex; gap: 10px; width: 90%; margin-top: 10px; }
+.Actions button { flex: 1; padding: 8px; border-radius: 10px; cursor: pointer; }
+
+/* Karakter terpilih */
+.character-btn.active { border-color: gold; box-shadow: 0 0 12px gold; }
+
+/* Popup */
+.popup-title { margin: 0 0 10px; position: static; font-size: 1.4rem; }
+.loading { text-align: center; font-style: italic; }
+.popup-btn {
+    padding: 8px 16px; border: none; border-radius: 10px;
+    background: rgb(6, 8, 126); color: white; cursor: pointer; font-size: 1rem;
+}
+.popup-btn:hover { background: rgb(30, 32, 170); }
+
+/* Quiz */
+.quiz-q { margin: 16px 0; }
+.quiz-opt {
+    display: block; width: 100%; text-align: left; margin: 6px 0; padding: 8px 12px;
+    border: 1px solid #aaa; border-radius: 8px; background: #f3f3f3; cursor: pointer; font-size: 0.95rem;
+}
+.quiz-opt:hover:not(:disabled) { background: #e0e0ff; }
+.quiz-opt.correct { background: #b6f2c2; border-color: green; }
+.quiz-opt.wrong { background: #f6b9b9; border-color: red; }
+.explain { font-size: 0.9rem; background: #fffbe0; padding: 8px; border-radius: 8px; }
+.score { font-weight: bold; font-size: 1.2rem; }
+
+/* Chat */
+.chat-log {
+    height: 300px; overflow-y: auto; border: 1px solid #ccc; border-radius: 10px;
+    padding: 10px; display: flex; flex-direction: column; gap: 8px;
+}
+.bubble { max-width: 85%; padding: 8px 12px; border-radius: 12px; line-height: 1.4; }
+.bubble p { margin: 0; }
+.bubble.user { align-self: flex-end; background: rgb(6, 8, 126); color: white; }
+.bubble.bot { align-self: flex-start; background: #eee; }
+
+.chat-input input { flex: 1; padding: 8px; border-radius: 8px; border: 1px solid #aaa; }

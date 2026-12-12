@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Buddy</title>
+    <link rel="stylesheet" href="style2.css">
+    <link rel="stylesheet" href="style2_tambahan.css">
+</head>
+<body>
+
+    <h2>Study Buddy</h2>
+
+    <div class="CharBox">
+        <img id="mainCharacter" src="Pixel_Naruto.jpg" alt="Character">
+    </div>
+
+    <h3>Choose your buddy!</h3>
+
+    <div class="PickBox">
+        <button class="character-btn" data-char="Goku" title="Goku"><img src="Goku.png" alt="Goku"></button>
+        <button class="character-btn" data-char="Megumi" title="Megumi"><img src="Megumi.jpg" alt="Megumi"></button>
+        <button class="character-btn" data-char="Naruto" title="Naruto"><img src="Naruto.jpg" alt="Naruto"></button>
+        <button class="character-btn" data-char="Reigen" title="Reigen"><img src="Reigen.jpg" alt="Reigen"></button>
+        <button class="character-btn" data-char="Rimuru" title="Rimuru"><img src="Rimuru.jpg" alt="Rimuru"></button>
+    </div>
+
+    <div class="Box1">
+        <div class="InputButtons">
+            <button class="File" id="fileBtn" type="button">Upload File (.txt/.md)</button>
+        </div>
+        <input type="file" id="fileInput" accept=".txt,.md" hidden>
+        <textarea id="Paste" placeholder="Paste study materials here..."></textarea>
+        <div class="Actions">
+            <button id="btnSummary" type="button">📝 Summary</button>
+            <button id="btnQuiz" type="button">❓ Quiz</button>
+            <button id="btnChat" type="button">💬 Chat</button>
+        </div>
+    </div>
+
+    <div id="Popup" class="Pop-up">
+        <div class="popup-box">
+            <button id="popupClose" class="popup-Close">&times;</button>
+            <div id="popupContent"></div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/showdown@2.1.0/dist/showdown.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

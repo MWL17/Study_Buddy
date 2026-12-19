@@ -1,7 +1,7 @@
 // ============================================================
 // CONFIG: API key, Gemini model, and character data
 // ============================================================
-const API_KEY = "AQ.Ab8RN6L4t02M5brEHc_wjzSveuljnKg2PNDVz0L58QmqQxsvBg";
+const API_KEY = "AQ.Ab8RN6JosYD-Fsps0QNvia92bICgk56HHT9uHZotablTQ137Ew"
 const MODEL = "gemini-3.6-flash"; 
 
 // Format: key: [display name, persona/personality]

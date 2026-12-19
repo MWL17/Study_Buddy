@@ -2,7 +2,7 @@
 // CONFIG: API key, Gemini model, and character data
 // ============================================================
 const API_KEY = "AQ.Ab8RN6JosYD-Fsps0QNvia92bICgk56HHT9uHZotablTQ137Ew"
-const MODEL = "gemini-3.6-flash"; 
+const MODEL = "gemini-3.8-flash"; 
 
 // Format: key: [display name, persona/personality]
 // The persona is injected into the system prompt so the AI answers in character
